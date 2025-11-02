@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roba</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="'hero-content">
+        <h1>Your trusted Partner in Cyber security</h1>
+        <p>
+          We provide cutting-edge solutions to safeguard your digital assets.
+        </p>
+        <a href="#services" class="cta-button">Explore Services</a>
+      </div>
+      <div class="hero-image">
+        <img src="cyber_security_image.jpg" alt="Cyber Security Concepts" />
+      </div>
+    </header>
+    <!-- Navigation menu -->
+    <nav class="navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#login">Login</a></li>
+        <li><a href="#register">Register</a></li>
+      </ul>
+    </nav>
+    <br />
+    <header class="registration-header">
+      <h1>Create an Account</h1>
+      <p>Join us in safegurding your digital world.</p>
+    </header>
+    <div class="registration-container">
+      <form action="register.php" method="post">
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            minlength="8"
+            required
+          />
+          <span id="password-strength"></span>
+          <div class="password-strength-indicator">
+            <div class="indicator-bar"></div>
+            <div class="indicator-label">Weak</div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="confirm-password">Confirm Password</label>
+          <input
+            type="password"
+            id="confirm-password"
+            name="confirm-password"
+            minlength="8"
+            required
+          />
+        </div>
+        <button type="submit" class="register-button">Register</button>
+      </form>
+    </div>
+    <script src="password-strength.js"></script>
+    <script src=""></script>
+    <header class="signin-header">
+      <h1>Welcome Back</h1>
+      <p>Sign in to access your account</p>
+    </header>
+
+    <div class="sigin-contaier">
+      <form action="login.php" method="post">
+        <div class="form-group">
+          <label for="username">Username or Email</label>
+          <input type="text" id="username" name="username" required />
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required />
+        </div>
+        <div class="form-group remeber-me">
+          <input type="checkbox" id="remember-me" name="remember-me" />
+          <label for="remember-me">Remember Me</label>
+        </div>
+        <button type="submit" class="signin-button">Sign In</button>
+      </form>
+      <div class="forget-password">
+        <a href="forget-password.html">Forgot Password?</a>
+      </div>
+    </div>
+
+    <header class="forgot-password-header">
+      <h1>Forgot Your Password?</h1>
+      <p>Enter your email to reset your password.</p>
+    </header>
+    <div class="forgot-password-container">
+      <form id="email-form" action="#" method="post">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <button type="submit" class="submit-email-button">Submit</button>
+      </form>
+
+      <div class="otp-form" style="display: none">
+        <p>
+          A verification code has been sent to your email. Please enter it
+          below.
+        </p>
+        <form action="#" method="post">
+          <div class="form-group">
+            <label for="otp">Verification Code</label>
+            <input type="text" id="otp" name="otp" required />
+          </div>
+          <button type="submit" class="submit-otp-button">Submit</button>
+        </form>
+      </div>
+      <div class="reset-password-form" style="display: none">
+        <p>Enter your new password.</p>
+        <form action="#" method="post">
+          <div class="form-group">
+            <label for="new-password">New Password</label>
+            <input
+              type="password"
+              id="new-password"
+              name="new-password"
+              minlength="8"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="confirm-new-password">Confirm New Password</label>
+            <input
+              type="password"
+              id="confirm-new-password"
+              name="confirm-new-password"
+              minlength="8"
+              required
+            />
+          </div>
+          <button type="submit" class="reset-password">Reset Password</button>
+        </form>
+      </div>
+    </div>
+    <header class="dashboard-header">
+      <h1>Welcome, [Username]!</h1>
+      <p>Your personal dashboard for managing your account and services.</p>
+    </header>
+    <div class="dashboard-container">
+      <div class="profile-section">
+        <h2>Your Profile</h2>
+        <p>Name: [Full Name]</p>
+        <p>Email: [Email Address]</p>
+        <a href="edit_profile.html" class="edit-profile-link">Edit Profile</a>
+      </div>
+      <div class="services-section">
+        <h2>Your Services</h2>
+        <ul>
+          <l1>Service 1; [service Name]</l1>
+          <l1>Service 2; [service Name]</l1>
+        </ul>
+        <a href="services.html" class="view-all-services-link"
+          >View All Services</a
+        >
+      </div>
+      <div class="account-selection">
+        <h2>Account Settings</h2>
+        <ul>
+          <li><a href="change_password.html">Change Password</a></li>
+          <li><a href="manage_notifictios.html">Manage Notifications</a></li>
+        </ul>
+      </div>
+    </div>
+    <header class="contact-header">
+      <h1>Contact Us</h1>
+      <p>We're here to assit you. Reach out to us with any inquiries.</p>
+
+
+  </header>
+  <div class="contact-container">
+      <form action="contact_submission.php" method="post">
+          <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" required>
+
+          </div>
+          <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" requred>
+
+          </div>
+          <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required>
+
+          </div>
+          <div class="form-group">
+              <label for="message">Meassage</label>
+              <textarea name="message" id="message" cols="30" rows="5" required></textarea>
+
+
+          </div>
+          <button type="submit" class="submit-button">Submit</button>
+      </form>
+
+  </div>
+  <footer class="footer">
+      <div class="support-info">
+          <p>Contact Customer Support:</p>
+          <p>Email: support@robaenterprise.com</p>
+          <p>Phone: +2(547) 126-52505</p>
+
+      </div>
+
+  </footer>
+  </body>
+</html>

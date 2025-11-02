@@ -1,0 +1,318 @@
+/* Reset some default settings*/
+body, h1, h2, h3, p{
+    margin :0;
+    padding: 0;
+}
+/*Home Section */
+.hero{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #222;
+    color: #fff;
+    padding: 100px 0;
+}
+.hero-content{
+    flex: 1;
+    padding-left: 50px;
+}
+.hero h1{
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+.hero p{
+    font-size: 18px;
+    margin-bottom: 30px;
+}.cta-button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+.cta-button:hover{
+    background-color: #0056b3;
+}
+.hero-image{
+    flex: 1;
+    text-align: center;
+}
+.hero-image img{
+    max-width: 100%;
+    height: auto;
+}
+/*Navigation Menu */
+.navigation{
+    background-color: #333;
+    padding: 10px 0;
+}
+.navigation ul{
+    list-style: none;
+    text-align: center;
+}
+.navigation li{
+    display: inline-block;
+    margin: 0 15px;
+}
+.navigation a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+.navigation a:hover{
+    color: #007bff;
+}
+/* Registration Page */
+.registration-header{
+    text-align: center;
+    padding: 100px 0;
+}
+.registration-header h1{
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+.registration-header p{
+    font-size: 18px;
+}
+.registration-container{
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.form-group{
+    margin-bottom: 20px;
+}
+.form-group label{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.password-strength-indicator{
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+}
+.indicator-bar{
+    flex-grow: 1;
+    height: 10px;
+    background-color: #ddd;
+    border-radius: 5px;
+    position: relative;
+}
+.indicator-label{
+    font-size: 12px;
+    margin-left: 10px;
+}
+.register-button{
+    display: block;
+    width: 100px;
+    padding: 12px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.register-button:hover {
+    background-color: #0056b3;
+}
+/* Sign In Page */
+.signin-header {
+    text-align: center;
+    padding: 100px 0;
+}
+.signin-header h1{
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+.signin-header p{
+    font-size: 18px;
+}
+.signin-container{
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rbba(0,0,0,0.1);
+}
+.remember-me label{
+    font-weight: normal;
+    margin-left: 10px;
+}
+.signin-butto{
+    display: block;
+    width: 100px;
+    padding: 12px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.signin-button:hover{
+    background-color: #0056b3;
+}
+.forgot-password{
+    text-align: center;
+    margin-top: 15px;
+}
+.forgot-password a {
+    text-decoration: none;
+    color: #007bff;
+    font-size: 14px;
+}
+.forgot-password align-self: hover{
+    text-decoration: underline;
+}
+/* Forgot password page */
+.forgot-password-header{
+    text-align: center;
+    padding: 100px 0;
+}
+.forgot-password-header h1{
+    font-size: 36px;
+    margin-bottom: 20px;
+
+}
+.forgot-password-header p{
+    font-size: 18px;
+}
+.forgot-password-container{
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.submit-email-button,
+.submit-otp-button,
+.reset-password-button{
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.submit-email-button:hover,
+.submit-otp-button:hover,
+reset-password-button:hover{
+    background-color: #0056b3;
+
+}
+/* user Dashboard */
+.dashboard-header{
+    text-align: center;
+    padding: 100px 0;
+
+}
+.dashboard-header h1{
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+.dashboard-header p{
+    font-size: 18px;
+}
+.dashboard-container{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid#ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.profile-section,
+.service-section,
+.account-section{
+    margin-bottom: 30px;
+}
+.profile-section h2,
+.service-sectionh2,
+.account-section h2{
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.profile-section p,
+.service-section ul,
+.account-section ul{
+    font-size: 16px;
+    margin-bottom: 10px;
+
+}
+.edit-profile link,
+.view-all-services-link{
+    display: inline-block;
+    font-size: 14px;
+    color: #007bff;
+
+}
+.edit-profile:hover,
+.view-all-services-link:hover{
+    text-decoration: underline;
+}
+.error-message{
+    color: #ff0000;
+    font-size: 14px;
+    display: none;/*Initially hiden */
+}
+.successful-message{
+    color: #00cc66;
+    font-size: 14px;
+    display: none;
+}
+/* About Us page */
+.about-header{
+    text-align: center;
+    padding: 100px 0;
+}
+.about-header h1{
+    font-size: 36px;
+    margin-bottom: 20px;
+
+}
+.about-header p{
+    font-size: 18px;
+}
+.about-container{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid#ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.about-container h2{
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.about-container p,
+.about-container ul{
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.about-container ul{
+    list-style-type: disc;
+    margin-left: 20px;
+}
